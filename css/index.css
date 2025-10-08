@@ -1,0 +1,365 @@
+.phone {
+    font-size: 30px;
+    margin: 0;
+    padding: 0;
+}
+
+.so3 {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+}
+
+.so3 .p {
+    font-size: 13px;
+}
+
+.fa-solid {
+    font-size: 25px;
+}
+
+.so3 .hotline {
+    color: red;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.so3 .hotline:hover {
+    color: #e0c8c8;
+}
+
+/*MAIN MENU*/
+.mainmenu {
+    background-color: #EB3E32;
+    padding: 10px 0;
+}
+
+.mainmenu .menu-list {
+    display: flex;
+    list-style: none;
+    justify-content: space-between;
+    align-items: center;
+    /* Căn giữa các mục (li) theo chiều dọc */
+    margin-bottom: 0;
+    /* Loại bỏ lề dưới mặc định của thẻ <ul> */
+    padding-left: 0;
+}
+
+.danhmuc {
+    font-size: 13px;
+    font-weight: bold;
+    margin: 0;
+    padding: 0;
+    color: #fff;
+    position: relative;
+    margin-left: 28px;
+    cursor: pointer;
+}
+
+.danhmuc::before {
+    position: absolute;
+    content: "";
+    width: 10px;
+    height: 3px;
+    background-color: #fff;
+    top: 14px;
+    left: -20px;
+}
+
+.danhmuc::after {
+    position: absolute;
+    content: "";
+    width: 13px;
+    height: 2px;
+    background-color: #fff;
+    left: -20px;
+    top: 8px;
+}
+
+.trangchu {
+    position: relative;
+}
+
+.trangchu::before {
+    content: "";
+    position: absolute;
+    width: 1px;
+    height: 25px;
+    background-color: #fff;
+    left: -15px;
+}
+
+.mainmenu .menu-list li {
+    color: #fff;
+}
+
+.mainmenu .menu-list li:hover {
+    color: yellow;
+}
+
+.footer {
+    background-color: #24272E;
+}
+
+.footer ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.footer ul li,
+p {
+    color: #a3a6ad;
+    font-size: 12px;
+}
+
+.footer ul li:hover {
+    color: yellow;
+    cursor: pointer;
+}
+
+.footer h4,
+.footer h5 {
+    padding: 20px 0;
+    color: #fff;
+}
+
+.info {
+    display: flex;
+    gap: 10px;
+    margin-top: 10px;
+}
+
+.box {
+    height: 50px;
+    width: 50px;
+    background-color: #fff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+
+}
+
+.box1 {
+    position: relative;
+    overflow: hidden;
+    cursor: pointer;
+}
+
+.box2 {
+    position: relative;
+    overflow: hidden;
+    cursor: pointer;
+}
+
+.box3 {
+    position: relative;
+    overflow: hidden;
+    cursor: pointer;
+}
+
+.box4 {
+    position: relative;
+    overflow: hidden;
+    cursor: pointer;
+}
+
+.fa-facebook-f {
+    color: #3B5897;
+    z-index: 999;
+    transition: color 0.3s ease, font-size 0.3s ease;
+}
+
+.fa-twitter {
+    color: #33CAFD;
+    z-index: 999;
+    transition: color 0.3s ease, font-size 0.3s ease;
+}
+
+.fa-google {
+    color: #DB5444;
+    z-index: 999;
+    transition: color 0.3s ease, font-size 0.3s ease;
+}
+
+.fa-youtube {
+    color: #DA4A38;
+    z-index: 999;
+    transition: color 0.3s ease, font-size 0.3s ease;
+}
+
+.hieuung1 {
+    height: 50px;
+    width: 70px;
+    background-color: #3B5897;
+    position: absolute;
+    transform: rotate(45deg);
+    bottom: -30px;
+    left: -30px;
+    transition: transform 0.3s ease;
+}
+
+.box1:hover .fa-facebook-f {
+    color: #fff;
+    font-size: 20px;
+}
+
+.box1:hover .hieuung1 {
+    transform: rotate(45deg) scaleY(4);
+}
+
+.hieuung2 {
+    height: 50px;
+    width: 70px;
+    background-color: #33CAFD;
+    position: absolute;
+    transform: rotate(45deg);
+    bottom: -30px;
+    left: -30px;
+    transition: transform 0.3s ease;
+}
+
+.box2:hover .fa-twitter {
+    color: #fff;
+    font-size: 20px;
+}
+
+.box2:hover .hieuung2 {
+    transform: rotate(45deg) scaleY(4);
+}
+
+.hieuung3 {
+    height: 50px;
+    width: 70px;
+    background-color: #DB5444;
+    position: absolute;
+    transform: rotate(45deg);
+    bottom: -30px;
+    left: -30px;
+    transition: transform 0.3s ease;
+}
+
+.box3:hover .fa-google {
+    color: #fff;
+    font-size: 20px;
+}
+
+.box3:hover .hieuung3 {
+    transform: rotate(45deg) scaleY(4);
+}
+
+.hieuung4 {
+    height: 50px;
+    width: 70px;
+    background-color: #DA4A38;
+    position: absolute;
+    transform: rotate(45deg);
+    bottom: -30px;
+    left: -30px;
+    transition: transform 0.3s ease;
+}
+
+.box4:hover .fa-youtube {
+    color: #fff;
+    font-size: 20px;
+}
+
+.box4:hover .hieuung4 {
+    transform: rotate(45deg) scaleY(4);
+}
+
+/*Nút bấm*/
+
+.nutbam:active {
+    transform: scale(0.95);
+}
+
+.mainmenu-list {
+    position: relative;
+}
+
+.hienthidanhmuc {
+    position: absolute;
+    background-color: #fff;
+    width: 250px;
+    z-index: 2;
+    top: 31px;
+    transition: all 0.5s ease;
+    opacity: 0;
+    transform: translateY(20px);
+    visibility: hidden;
+}
+
+
+
+.wrapper:hover .hienthidanhmuc {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+}
+
+.hienthidanhmuc img {
+    width: 20px;
+    height: 20px;
+    object-fit: cover;
+    border-radius: 50%;
+}
+
+.hienthidanhmuc .para {
+    margin-left: 10px;
+}
+
+.hienthidanhmuc .a {
+    display: flex;
+    padding: 10px;
+    height: 40px;
+    cursor: pointer;
+}
+
+.hienthidanhmuc .a:hover {
+    background-color: yellow;
+}
+
+.icon {
+    background-color: #fff;
+    position: relative;
+}
+
+.hienthiicon {
+    position: absolute;
+    background-color: #fff;
+    width: 100px;
+    height: 48px;
+    display: flex;
+    flex-direction: column;
+    display: none;
+}
+
+
+.hienthiicon a {
+    display: block;
+    color: #333;
+    text-decoration: none;
+
+}
+
+.hienthiicon.toggle {
+    display: block;
+}
+
+.icon a:hover {
+    color: rgb(230, 86, 13);
+    background-color: yellow;
+}
+
+.fa-user {
+    font-size: 20px;
+    cursor: pointer;
+}
+
+.logo-icon {
+    display: flex;
+    align-items: center;
+}
